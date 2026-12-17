@@ -167,11 +167,11 @@ importers:
   .:
     devDependencies:
       '@19h47/prettier-config':
-        specifier: ^1.0.0
-        version: 1.0.0
+        specifier: ^2.0.0
+        version: 2.0.0
       prettier:
-        specifier: ^2.1.2
-        version: 2.8.8
+        specifier: ^3.10.3
+        version: 3.10.3
       vite:
         specifier: ^8.4.4
         version: 8.4.4
@@ -181,8 +181,8 @@ importers:
 
 packages:
 
-  '@19h47/prettier-config@1.0.0':
-    resolution: {integrity: sha512-knLlEfp7BF7qIqcA1DyD5QgqhKFjnAxq629zkb/bVEf4ykQaJ35dTeu7Ys1FTIiNWFIqp5BvveA/JPp6yq2LBQ==}
+  '@19h47/prettier-config@2.0.0':
+    resolution: {integrity: sha512-icgsNYGzI6frgbWhn2G9zWxvVrKEfYNCaj8z+zYPv3i543cle5EJBfENi9N7nU675rK41OKUlW+26VV53MGSpg==}
 
   '@jridgewell/resolve-uri@3.1.3':
     resolution: {integrity: sha512-lhTtjtoEArWBjismtfS761S9Hlyn+nIZqOZVYoZ1Xn82PMNMVnk+jj/NhC4fAXGTs7ydONcJiR5vyQBTMDu27g==}
@@ -463,14 +463,9 @@ packages:
     resolution: {integrity: sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==}
     engines: {node: ^10 || ^12 || >=14}
 
-  prettier@1.19.1:
-    resolution: {integrity: sha512-s7PoyDv/II1ObgQunCbB9PdLmUcBZcnWOcxDh7O0N/UwDEsHyqkW+Qh28jW+mVuCdx7gLB0BotYI1Y6uI9iyew==}
-    engines: {node: '>=4'}
-    hasBin: true
-
-  prettier@2.8.8:
-    resolution: {integrity: sha512-tdN8qQGvNjw4CHbY+XXk0JgCXn9QiF21a55rBe5LJAU+kDyC4WQn4+awm2Xfk2lQMk5fKup9XgzTZtGkjBdP9Q==}
-    engines: {node: '>=10.13.0'}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
+    engines: {node: '>=14'}
     hasBin: true
 
   rolldown@1.5.0:
@@ -588,9 +583,9 @@ packages:
 
 snapshots:
 
-  '@19h47/prettier-config@1.0.0':
+  '@19h47/prettier-config@2.0.0':
     dependencies:
-      prettier: 1.19.1
+      prettier: 3.10.3
 
   '@jridgewell/resolve-uri@3.1.3': {}
 
@@ -766,9 +761,7 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.3.0
 
-  prettier@1.19.1: {}
-
-  prettier@2.8.8: {}
+  prettier@3.10.3: {}
 
   rolldown@1.5.0:
     dependencies:

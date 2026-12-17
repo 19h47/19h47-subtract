@@ -20,8 +20,8 @@
 	"author": "Jérémy Levron",
 	"license": "ISC",
 	"devDependencies": {
-		"@19h47/prettier-config": "^1.0.0",
-		"prettier": "^2.1.2",
+		"@19h47/prettier-config": "^2.0.0",
+		"prettier": "^3.10.3",
 		"vite": "^8.4.4",
 		"vitest": "^5.1.2"
 	},
