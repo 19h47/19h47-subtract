@@ -6,7 +6,8 @@
 	"scripts": {
 		"test": "jest",
 		"start": "./bin/start",
-		"prod": "./bin/production"
+		"prod": "./bin/production",
+		"release": "pnpm prod && pnpm publish"
 	},
 	"repository": {
 		"type": "git",
@@ -42,5 +43,6 @@
 		"webpack-dev-server": "^5.2.6",
 		"webpack-merge": "^5.1.4",
 		"webpack-notifier": "^1.8.0"
-	}
+	},
+	"packageManager": "pnpm@12.8.1"
 }

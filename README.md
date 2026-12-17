@@ -11,5 +11,5 @@ subtract(2, 1); // 1
 ## Test
 
 ```bash
-yarn test
+pnpm test
 ```
