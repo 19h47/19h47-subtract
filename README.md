@@ -1,5 +1,7 @@
 # @19h47/subtract
 
+> **Deprecated.** Use the operator: `total - number`.
+
 **@19h47/subtract** is a small module to subtract numbers.
 
 ```javascript
