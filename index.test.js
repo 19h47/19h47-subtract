@@ -1,3 +1,5 @@
+import { expect, test } from 'vitest';
+
 import subtract from './index.js';
 
 const tests = [];
